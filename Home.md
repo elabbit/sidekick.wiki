@@ -1,8 +1,8 @@
 Welcome to the sidekick wiki!
 
-splash
-login
-signup
+- splash
+- login
+- signup
 
 home page
 - weekly calendar on top
