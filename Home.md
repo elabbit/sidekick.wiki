@@ -5,15 +5,16 @@ Welcome to the sidekick wiki!
 - signup
 
 home page
-- weekly calendar on top
-- default: habits (both weekly and dailies)
-
-
-menu on the left 
-- home
-- habit tracker
-- to do list
-- fitness log
+- menu on the left 
+    - home
+    - habit tracker
+    - to do list
+    - fitness log
+- center display
+    - weekly calendar on top
+    - default: habits (both weekly and dailies)
+- right sidebar
+    - stats?
 
 
 ## Habits
