@@ -18,8 +18,8 @@ menu on the left
 
 ## Habits
 - each habit bar has:
-    - button to add habit tracks
-    - button to remove habit tracks
+    - button to add habit track
+    - button to remove habit track
     - click on habit to open edit modal: 
         - edit habit
         - delete habit
